@@ -1,6 +1,66 @@
 
 // BLOOME FLORIST - MAIN JAVASCRIPT
 
+// Data dummy produk untuk pengembangan dan pengujian frontend.
+const dummyProducts = [
+    {
+        id: 1,
+        name: "Rose Bouquet",
+        category: "Rose",
+        description: "Buket bunga mawar merah yang elegan untuk orang tersayang.",
+        price: 150000,
+        stock: 15,
+        image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600"
+    },
+    {
+        id: 2,
+        name: "Sunflower Bouquet",
+        category: "Sunflower",
+        description: "Buket bunga matahari yang ceria dan penuh energi positif.",
+        price: 125000,
+        stock: 12,
+        image: "https://images.unsplash.com/photo-1597848212624-e6c3c7b4e0c7?w=600"
+    },
+    {
+        id: 3,
+        name: "Lily Arrangement",
+        category: "Lily",
+        description: "Rangkaian bunga lily yang anggun dan menawan.",
+        price: 200000,
+        stock: 10,
+        image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600"
+    },
+    {
+        id: 4,
+        name: "Baby Breath Bouquet",
+        category: "Baby Breath",
+        description: "Buket baby breath dengan tampilan minimalis dan romantis.",
+        price: 100000,
+        stock: 20,
+        image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=600"
+    },
+    {
+        id: 5,
+        name: "Tulip Bouquet",
+        category: "Tulip",
+        description: "Buket tulip dengan perpaduan warna yang cantik.",
+        price: 250000,
+        stock: 8,
+        image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600"
+    },
+    {
+        id: 6,
+        name: "Mixed Flower Bouquet",
+        category: "Mixed Flowers",
+        description: "Kombinasi berbagai bunga segar untuk momen spesial.",
+        price: 175000,
+        stock: 14,
+        image: "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=600"
+    }
+];
+
+window.dummyProducts = dummyProducts;
+
 document.addEventListener("DOMContentLoaded", function () {
 
     console.log("BLOOMÉ FLORIST berhasil dimuat!");
