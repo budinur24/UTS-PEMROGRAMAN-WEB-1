@@ -76,6 +76,61 @@ Operasi yang telah diuji:
 
 Seluruh operasi CRUD telah berhasil diuji pada lingkungan lokal.
 
+### 7.1 Tampilan Website
+
+#### Halaman Utama
+![Halaman Utama](screenshoot/Halaman%20utama.png)
+
+#### Header
+![Header](screenshoot/header.png)
+
+#### Halaman Koleksi
+![Halaman Koleksi](screenshoot/Halaman%20koleksi.png)
+
+#### Produk
+![Produk](screenshoot/Produk.png)
+
+#### Kategori Produk
+![Kategori Produk](screenshoot/kategori%20produk.png)
+
+#### Detail Produk
+![Detail Produk](screenshoot/detail%20produk.png)
+
+#### Halaman About Us
+![Halaman About Us](screenshoot/Halaman%20about%20us.png)
+
+#### Footer
+![Footer](screenshoot/Footer.png)
+
+#### Halaman Registrasi
+![Halaman Registrasi](screenshoot/Halaman%20registrasi.png)
+
+#### Halaman Login
+![Halaman Login](screenshoot/Halaman%20login.png)
+
+#### Dashboard
+![Dashboard](screenshoot/Dashboard.png)
+
+#### Profil
+![Profil](screenshoot/profil.png)
+
+### 7.2 Pengujian REST API dengan Postman
+
+#### GET All Produk
+![GET All Produk](screenshoot/GET%20ALL%20PRODUK.jpeg)
+
+#### GET Produk by ID
+![GET Produk by ID](screenshoot/GET%20PRODUK%20by%20ID.jpeg)
+
+#### POST Create Produk
+![POST Create Produk](screenshoot/POST%20CREATE%20%20produk.jpeg)
+
+#### PUT Update Produk
+![PUT Update Produk](screenshoot/PUT%20UPGRADE%20produk.jpeg)
+
+#### DELETE Produk
+![DELETE Produk](screenshoot/DELETE%20produk.jpeg)
+
 ## 8. Kesimpulan
 
 Project BLOOMÉ FLORIST berhasil dikembangkan menjadi aplikasi website yang terhubung dengan database MySQL serta memiliki REST API untuk pengelolaan produk.
